@@ -1,0 +1,34 @@
+* {
+  font-family: "JetBrainsMono Nerd Font";
+  font-size: 12px;
+}
+
+window {
+  background-color: rgba(8, 8, 10, 0.95);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+#input {
+  margin: 8px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  border: none;
+}
+
+#inner-box {
+  margin: 8px;
+}
+
+#entry {
+  padding: 6px 10px;
+  border-radius: 8px;
+  color: #a1a1aa;
+}
+
+#entry:selected {
+  background-color: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+}
