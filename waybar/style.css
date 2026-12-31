@@ -16,7 +16,7 @@ window#waybar {
 #network,
 #battery,
 #tray {
-  background-color: rgba(11, 11, 15, 0.85);
+  background-color: rgba(11, 11, 15, 0.7);
   border-radius: 12px;
   padding: 4px 12px;
   color: #ffffff;
